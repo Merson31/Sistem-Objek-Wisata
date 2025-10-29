@@ -14,8 +14,16 @@ export default {
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
+            backgroundImage: {
+                'custom-pattern': "url(/images/1.JPG)",
+            }
         },
     },
 
-    plugins: [forms],
+    plugins: [
+        forms,
+        // require('flowbite/plugin')({
+        //     charts: true,
+        // }),   
+    ],
 };
